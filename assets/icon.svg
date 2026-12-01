@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ecfb8"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="0.38" cy="0.34" r="0.75">
+      <stop offset="0" stop-color="#7fe6d3"/>
+      <stop offset="0.35" stop-color="#17685f"/>
+      <stop offset="1" stop-color="#031211"/>
+    </radialGradient>
+  </defs>
+  <rect width="96" height="96" rx="22" fill="url(#back)"/>
+  <!-- The lens, and the script directly under it. -->
+  <path d="M40 38h16l22 20H18z" fill="#ffffff" opacity="0.22"/>
+  <circle cx="48" cy="28" r="17" fill="#052220"/>
+  <circle cx="48" cy="28" r="11" fill="url(#glass)"/>
+  <circle cx="44" cy="24" r="3" fill="#ffffff"/>
+  <path d="M19 59h58M27 71h42M36 83h24" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+</svg>
